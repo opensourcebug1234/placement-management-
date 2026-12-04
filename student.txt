@@ -1,0 +1,21 @@
+Name: Demo Student
+Profile field 1: pending
+Profile field 2: pending
+Profile field 3: pending
+Profile field 4: pending
+Profile field 5: pending
+Profile field 6: pending
+Profile field 7: pending
+Profile field 8: pending
+Profile field 9: pending
+Eligibility: eligible
+Academic field 1: pending
+Academic field 2: pending
+Academic field 3: pending
+Academic field 4: pending
+Academic field 5: pending
+Academic field 6: pending
+Academic field 7: pending
+Academic field 8: pending
+Academic field 9: pending
+Contact: verified
